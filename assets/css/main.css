@@ -1,0 +1,332 @@
+/* ==========================================
+   ESTILOS GENERALES
+========================================== */
+
+/* Selector Universal */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Selector de Etiqueta */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   ENCABEZADO
+========================================== */
+
+/* Selector por Clase */
+.header{
+    background-color: #0d3b66;
+    padding: 20px;
+}
+
+/* Selector Descendente */
+.header_nav .header_link{
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 0 8px;
+    display: inline-block;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+/* Selector por Atributo */
+a[href]{
+    font-weight: bold;
+}
+
+/* Botones del menú */
+.header__nav{
+    text-align: center;
+}
+
+.header__link{
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+.header__link:hover{
+    background-color: white;
+    color: #0d3b66;
+}
+
+/* ==========================================
+   CONTENIDO PRINCIPAL
+========================================== */
+
+.main{
+    width: 85%;
+    margin: 30px auto;
+}
+
+/* Selector Hijo Directo */
+.main > section{
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* ==========================================
+   BANNER
+========================================== */
+
+/* Selector por ID */
+#principal{
+    text-align: center;
+}
+
+/* Selector Combinado */
+section.banner{
+    text-align: center;
+}
+
+/* Foto del Index */
+
+.banner__foto{
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #0d3b66;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* Foto de Sobre Mi */
+
+.perfil__foto{
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #0d3b66;
+    display: block;
+    margin: 20px auto;
+}
+
+/* ==========================================
+   TÍTULOS
+========================================== */
+
+.titulo{
+    color: #0d3b66;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+h2{
+    color: #0d3b66;
+    margin-bottom: 15px;
+}
+
+/* Selector Adyacente */
+
+h2 + p{
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* ==========================================
+   INFORMACIÓN
+========================================== */
+
+.informacion{
+    background-color: #fafafa;
+}
+
+.informacion ul{
+    margin-left: 25px;
+}
+
+.informacion li{
+    margin: 10px 0;
+}
+
+/* Selector General de Hermanos */
+
+h2 ~ ul{
+    margin-top: 15px;
+}
+/* ==========================================
+   PORTAFOLIO
+========================================== */
+
+.proyectos{
+    background-color: #fafafa;
+}
+
+.proyectos article{
+    background-color: white;
+    border: 1px solid #dcdcdc;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.proyectos h2{
+    margin-bottom: 10px;
+}
+
+.proyectos p{
+    text-align: justify;
+}
+
+/* ==========================================
+   SOBRE MI
+========================================== */
+
+#descripcion{
+    text-align: center;
+}
+
+#descripcion p{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   CONTACTO
+========================================== */
+
+.contacto{
+    background-color: #fafafa;
+}
+
+.contacto ul,
+.contacto ol{
+    margin-left: 25px;
+    margin-top: 15px;
+}
+
+.contacto li{
+    margin-bottom: 10px;
+}
+
+/* Enlaces de redes */
+
+.contacto a{
+    color: #0d3b66;
+    text-decoration: none;
+}
+
+.contacto a:hover{
+    text-decoration: underline;
+}
+
+/* ==========================================
+   FORMULARIOS
+========================================== */
+
+form{
+    margin-top: 20px;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block;
+}
+
+/* Selector por atributo */
+
+input[type="email"]{
+    background-color: #ffffff;
+}
+
+input[type="text"]{
+    background-color: #ffffff;
+}
+
+input[type="submit"]{
+    background-color: #0d3b66;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover{
+    background-color: #124c87;
+}
+
+textarea{
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* ==========================================
+   LISTAS GENERALES
+========================================== */
+
+ul{
+    list-style-type: square;
+}
+
+ol{
+    list-style-type: decimal;
+}
+
+/* ==========================================
+   ETIQUETAS GENERALES
+========================================== */
+
+strong{
+    color: #0d3b66;
+}
+
+img{
+    max-width: 100%;
+}
+
+/* ==========================================
+   PIE DE PÁGINA
+========================================== */
+
+.footer{
+    background-color: #0d3b66;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 768px){
+
+    .main{
+        width: 95%;
+    }
+
+    .header__link{
+        display: block;
+        margin: 10px 0;
+    }
+
+    .banner__foto,
+    .perfil__foto{
+        width: 150px;
+        height: 190px;
+    }
+
+    .titulo{
+        font-size: 28px;
+    }
+
+}
